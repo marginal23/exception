@@ -12,12 +12,11 @@ int readCount() {
 	size_t used = 0;
 	int value = stoi(text, &used);
 	if (used != text.size()) {
-		throw invalid_argument("Enter only count");
+		throw invalid_argument("Invalid input");
 	}
 	return value;
 }
 
-using namespace std;
 int main() {
 
 	try {
@@ -31,10 +30,10 @@ int main() {
 		int countParticipants;
 		double price;
 
-		cout << "Зlease enter participants: ";
+		cout << "Please enter participants: ";
 		countParticipants = readCount();
 		if (countParticipants < countMinParticipants || countParticipants > countMaxParticipants) {
-			throw out_of_range("ount of participants must be from 1 to 40");
+			throw out_of_range("Count of participants must be from 1 to 40");
 		}
 
 		cout << "please enter price: ";
@@ -49,17 +48,13 @@ int main() {
 		else {
 			price = price * countParticipants;
 		}
+
+		cout << fixed << setprecision(2);
+		cout << "Total: " << price << " rub." << endl;
 	}
-
-
-
-
-
-
-
-
-
-
+	catch (const exception& e) {
+		cout << "Error: " << e.what() << endl;
+	}
 
 	return 0;
 }
