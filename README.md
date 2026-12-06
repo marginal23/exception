@@ -1,6 +1,13 @@
 # Lab 08 — Exceptions, Testing and Debugging
 
-## Variant 10
+## Author
+
+Surname Name
+Group: PI-XX
+
+## Variant
+
+Variant 10
 
 The program calculates the cost of a group excursion.
 
@@ -28,7 +35,7 @@ Invalid input is handled with exceptions:
 | Participants out of range 1–40 | `0`, `41` | `out_of_range` |
 | Price out of range 1–10000 | `0`, `10001` | `out_of_range` |
 
-The `readCount` function throws an exception when the number is written incorrectly.
+The `readInteger` function throws an exception when the number is written incorrectly.
 The `main` function catches all errors in `catch` and prints a message.
 The discount is chosen with a regular `if` statement, not with an exception.
 
@@ -40,3 +47,14 @@ The discount is chosen with a regular `if` statement, not with an exception.
 | 14 | 100 | 1400.00 |
 | 15 | 100 | 1200.00 |
 | 40 | 10000 | 320000.00 |
+
+## How to run
+
+Open the project in Visual Studio and run without debugging: Ctrl+F5.
+
+## Project structure
+
+- `exceptions.cpp` — source code of the lab
+- `README.md` — project description
+- `LICENSE` — MIT license
+- `.gitignore` — Visual Studio exclusions
