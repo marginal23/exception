@@ -2,8 +2,8 @@
 
 ## Author
 
-Surname Name
-Group: PI-XX
+Satin Vladimir  
+Group: PI-261
 
 ## Variant
 
